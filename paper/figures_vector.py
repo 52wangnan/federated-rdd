@@ -4,8 +4,8 @@ embedded. No microdata is read.
     python paper/figures_vector.py
 
 Figure 2  estimates under heterogeneous site composition, two panels: (a) covariate composition across ten
-          participants, (b) treated-to-control ratios across participants (results/charls_ik/partitions.csv);
-Figure 3  conventional covariate-adjusted IK estimates by number of participants (same file);
+          sites, (b) treated-to-control ratios across sites (results/charls_ik/partitions.csv);
+Figure 3  conventional covariate-adjusted IK estimates by number of sites (same file);
 Figure 4  coalition sample size and minimum detectable effects (results/composition_coalitions/).
 The plotting code follows the PNG versions in paper/charls_ik_analysis.py (Figures 2 and 3) and
 paper/figures_charls.py (Figure 4). Figure 1 is a diagram drawn by the authors.
@@ -51,7 +51,7 @@ def figure_3():
     z = pdpart[pdpart.kind == 'K']; fig, ax = plt.subplots(figsize=(6.3, 3.4))
     ax.plot(z.rep, z.tau, label='FSRD / pooled', lw=2); ax.plot(z.rep, z.ivw, label='Inverse-variance average', lw=1)
     ax.plot(z.rep, z['mean'], label='Simple average', lw=1)
-    ax.set(xlabel='Number of participants', ylabel='Estimated health-score jump')
+    ax.set(xlabel='Number of sites', ylabel='Estimated health-score jump')
     ax.legend(fontsize=8); ax.grid(alpha=.2); fig.tight_layout()
     fig.savefig(OUT / 'Figure_3.pdf'); plt.close(fig)
 
