@@ -194,7 +194,7 @@ python run_all.py --paper                 # then the IK analyses reported in the
 | Table 8 (design S6) | `paper/composition_coalitions.py` | `results/composition_coalitions/s6_manuscript_table.csv` |
 | Table 9 (CHARLS 2018) | `paper/charls_ik_analysis.py` | `results/charls_ik/charls_main.csv`, `results/charls_ik/regions.csv` |
 | Figure 2 (a) and (b) (heterogeneous site composition: covariates, treated-to-control ratios) | `paper/charls_ik_analysis.py`, `paper/figures_vector.py` | `results/charls_ik/partitions.csv`, `results/figures_vector/Figure_2.pdf` |
-| Figure 3 (estimates by number of participants) | `paper/charls_ik_analysis.py`, `paper/figures_vector.py` | `results/charls_ik/partitions.csv`, `results/figures_vector/Figure_3.pdf` |
+| Figure 3 (estimates by number of sites) | `paper/charls_ik_analysis.py`, `paper/figures_vector.py` | `results/charls_ik/partitions.csv`, `results/figures_vector/Figure_3.pdf` |
 | Figure 4 (coalitions of regions) | `paper/composition_coalitions.py`, `paper/figures_charls.py`, `paper/figures_vector.py` | `results/composition_coalitions/coalitions_ik.csv`, `coalition_fit.csv`, `results/figures_vector/Figure_4.pdf` |
 | Supplementary Figure C.1 | `paper/extensions_s3_curvature.py` | `results/extensions/curvature_coverage.png` |
 | Supplementary Tables C.1–C.8 (CHARLS specifications and diagnostics, 2015 and 2018) | `charls/run_charls.py`, `charls/make_charls_tables.py`, `charls/compare_waves.py` | `results/charls/`, `results/charls_2015/` |
