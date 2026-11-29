@@ -129,8 +129,8 @@
     },
     {
       "path": "paper/extensions_s3_curvature.py",
-      "sha256": "f907d7d18db44750355ffd02d40331e45fe3fcd406f1421fb03a197d3c709ad8",
-      "bytes": 9891
+      "sha256": "c34c3a93a2cb3e36a2b92d47735a295e70fd99cc9c7f78d6a5e1c7438c87d107",
+      "bytes": 9888
     },
     {
       "path": "paper/figures_bandwidth.py",
@@ -514,13 +514,13 @@
     },
     {
       "path": "results/extensions/curvature_coverage.pdf",
-      "sha256": "9d50434f6d20ace5474b699c1b71ee1abcacbdb29c430173585b75ba26a47150",
-      "bytes": 17551
+      "sha256": "2659fe67c1d7a7a643a7b653ca6ddab5fa56a47aab5c822c55444645ecdfe8f7",
+      "bytes": 19411
     },
     {
       "path": "results/extensions/curvature_coverage.png",
-      "sha256": "60af1114f5ecdf4c47ffb1e56d4ff0bfd5e2fb8c1ccc35be089c212d5651b186",
-      "bytes": 96248
+      "sha256": "cbd5df81833a0df3d409ed92135bc1ae188824689cfb3fd169dcd4c84f1c9c9f",
+      "bytes": 105908
     },
     {
       "path": "results/extensions/curvature_summary.csv",
