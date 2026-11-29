@@ -107,7 +107,7 @@ def charls():
     plt.rcParams.update({'font.family':'DejaVu Serif','font.size':10})
     for kind in ['covariate','allocation','K']:
         z=pdpart[pdpart.kind==kind];fig,ax=plt.subplots(figsize=(6.3,3.4));ax.plot(z.rep,z.tau,label='FSRD / pooled',lw=2);ax.plot(z.rep,z.ivw,label='Inverse-variance average',lw=1);ax.plot(z.rep,z['mean'],label='Simple average',lw=1)
-        ax.set(xlabel='Number of participants' if kind=='K' else 'Partition replication',ylabel='Estimated health-score jump');ax.legend(fontsize=8);ax.grid(alpha=.2);fig.tight_layout();fig.savefig(OUT/f'partitions_{kind}.png',dpi=220);plt.close(fig)
+        ax.set(xlabel='Number of sites' if kind=='K' else 'Partition replication',ylabel='Estimated health-score jump');ax.legend(fontsize=8);ax.grid(alpha=.2);fig.tight_layout();fig.savefig(OUT/f'partitions_{kind}.png',dpi=220);plt.close(fig)
     reg=[]
     for s in S:
         try:r=rc.run([s],bw='ik',covs=False);reg.append(rc.row_of(r,site=s.name))
