@@ -136,7 +136,7 @@ def displays():
     fig, axes = plt.subplots(1, 2, figsize=(9, 3.5), sharey=True)
     styles = [('IK conventional', '#b75b32', 'o'), ('IK robust BC', '#236b9a', 's'),
               ('CCT conventional', '#aa7b11', '^'), ('CCT robust BC', '#51753b', 'D')]
-    for ax, design, title in zip(axes, ['S5', 'S4'], ['(a) Quadratic curvature (S5)', '(b) Lee quintic design (S4)']):
+    for ax, design, title in zip(axes, ['S5', 'S4'], ['(a) Quadratic curvature design', '(b) Lee quintic design']):
         for j, (label, color, marker) in enumerate(styles):
             g = df[(df.design == design) & (df.method == label)].sort_values('K')
             ax.errorbar(np.arange(4) + (j - 1.5) * .07, g.coverage, yerr=1.96 * g.MCSE_coverage,
